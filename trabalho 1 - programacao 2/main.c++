@@ -164,6 +164,6 @@ int main(void){
 
     // dados da turma aqui
     mostrarMenu();
-    delete[] turma; 
+    delete[] turma; // finalizando o requisito
     return 0;
 }
