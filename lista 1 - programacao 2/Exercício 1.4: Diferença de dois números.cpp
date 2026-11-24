@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
-
-int main() {
+int main()
+{
     // criando as variaveis
     int a;
     int b;
@@ -10,8 +10,7 @@ int main() {
     cin >> a;
     cout << "Vai tirar quantos ";
     cin >> b;
-    // operando 
-
+    // operando
     cout << "O resultado da diferenca é: "<<a-b<< endl;
     return 0;
 }

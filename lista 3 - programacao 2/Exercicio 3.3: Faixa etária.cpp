@@ -1,13 +1,10 @@
 #include <iostream>
 using namespace std;
-
 int idade;
-
 int main()
 {
     cout << "Digite sua idade: ";
     cin >> idade;
-
     if (idade < 0)
     {
         cout << "Isso é impossivel!" << endl;
@@ -36,6 +33,5 @@ int main()
     {
         cout << "Idoso." << endl;
     }
-
     return 0;
 }

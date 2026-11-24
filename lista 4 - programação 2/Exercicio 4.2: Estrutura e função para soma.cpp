@@ -1,9 +1,11 @@
 #include  <iostream>
 using namespace std;
-float soma(float a, float b){
+float soma(float a, float b)
+{
     return a+b;
 }
-int main(){ 
+int main()
+{
     int a, b;
     cout<<"Digite o numero que voce quer somar:";
     cin >> a;

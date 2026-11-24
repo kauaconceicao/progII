@@ -1,9 +1,11 @@
 #include  <iostream>
 using namespace std;
-float converter(float quantidade, float cambio){
+float converter(float quantidade, float cambio)
+{
     return quantidade*cambio;
 }
-int main(){ 
+int main()
+{
     int qtd, cbio;
     cout<<"Digite a quantidade de dolares a serem convertidos: ";
     cin >> qtd;
