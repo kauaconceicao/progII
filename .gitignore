@@ -1,10 +1,7 @@
-# Executáveis e arquivos de compilação
+
 a.out
 *.o
 *.out
-*.exe
-
-# Arquivos temporários de editores
 *.swp
 *.swo
 *~
